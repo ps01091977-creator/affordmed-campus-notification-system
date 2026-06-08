@@ -1,0 +1,21 @@
+Starting Priority Inbox Processing...
+
+⚠️ No AUTH_TOKEN provided. Falling back to mock data to demonstrate functionality.
+Fetched 25 total notifications.
+Found 22 unread notifications.
+
+Computing Priority Inbox (Top 10)...
+
+=== TOP 10 PRIORITY INBOX ===
+1. [Placement] Mock Placement Notification 21 (Score: 3, Date: 6/6/2026, 11:22:43 am)
+2. [Placement] Mock Placement Notification 11 (Score: 3, Date: 30/5/2026, 12:29:51 pm)
+3. [Placement] Mock Placement Notification 1 (Score: 3, Date: 25/5/2026, 4:24:45 am)
+4. [Placement] Mock Placement Notification 17 (Score: 3, Date: 20/5/2026, 5:48:30 pm)
+5. [Placement] Mock Placement Notification 16 (Score: 3, Date: 19/5/2026, 8:13:57 am)
+6. [Placement] Mock Placement Notification 24 (Score: 3, Date: 13/5/2026, 12:22:27 pm)
+7. [Result] Mock Result Notification 2 (Score: 2, Date: 6/6/2026, 11:59:14 pm)
+8. [Result] Mock Result Notification 22 (Score: 2, Date: 4/6/2026, 4:17:35 pm)
+9. [Result] Mock Result Notification 3 (Score: 2, Date: 31/5/2026, 7:15:53 am)
+10. [Result] Mock Result Notification 6 (Score: 2, Date: 29/5/2026, 9:03:24 am)
+
+Processing complete.
